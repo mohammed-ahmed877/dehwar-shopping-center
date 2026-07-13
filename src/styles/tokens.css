@@ -1,0 +1,58 @@
+/*
+  Dehwar Shopping Center — design tokens
+  Palette nods to Pakistani truck-art color pairing (marigold + teal)
+  filtered through a quiet, Apple/Notion-style glass surface, rather than
+  literal ornamentation. Dark mode = deep indigo night; light = warm ivory.
+*/
+
+:root {
+  --font-display: "Sora", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --accent: #ff6b35;       /* marigold / truck-art orange */
+  --accent-dark: #e0551f;
+  --accent-2: #0ea5a4;     /* teal */
+  --accent-3: #ffc857;     /* highlight yellow */
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  --shadow-soft: 0 8px 30px rgba(15, 23, 42, 0.12);
+  --shadow-lift: 0 16px 48px rgba(15, 23, 42, 0.18);
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme="light"] {
+  --bg: #f7f5f2;
+  --bg-elevated: #ffffff;
+  --bg-mesh-1: #ffe3d1;
+  --bg-mesh-2: #d7f4f0;
+  --text-primary: #14181f;
+  --text-secondary: #565f6e;
+  --text-muted: #8a92a0;
+  --border: rgba(20, 24, 31, 0.08);
+  --glass-bg: rgba(255, 255, 255, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.6);
+  --glass-blur: blur(18px);
+  --success: #1a9c6b;
+  --danger: #d84343;
+}
+
+[data-theme="dark"] {
+  --bg: #0b1120;
+  --bg-elevated: #121a2e;
+  --bg-mesh-1: #2a1a3d;
+  --bg-mesh-2: #0c2f3a;
+  --text-primary: #f3f5f9;
+  --text-secondary: #aab2c5;
+  --text-muted: #6b7488;
+  --border: rgba(255, 255, 255, 0.09);
+  --glass-bg: rgba(18, 26, 46, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-blur: blur(18px);
+  --success: #34d399;
+  --danger: #f87171;
+}

@@ -1,0 +1,72 @@
+.pd-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.pd-image {
+  padding: 16px;
+  position: sticky;
+  top: 100px;
+}
+
+.pd-image img {
+  border-radius: var(--radius-md);
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.pd-info h1 {
+  font-size: 1.8rem;
+  margin: 8px 0 6px;
+}
+
+.pd-price {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 10px 0;
+}
+
+.pd-specs {
+  margin: 0 0 20px;
+  padding-left: 20px;
+  color: var(--text-secondary);
+}
+
+.pd-specs li {
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+.pd-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.qty-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 16px;
+}
+
+.qty-control button {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: var(--text-primary);
+  width: 20px;
+}
+
+@media (max-width: 800px) {
+  .pd-grid { grid-template-columns: 1fr; }
+  .pd-image { position: static; }
+}
